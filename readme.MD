@@ -27,3 +27,8 @@ The application follows a microservices architecture with the following componen
 •	MySQL – Used by Shipping service
 •	Redis – Used by User & Cart services (caching)
 •	RabbitMQ – Used by Payment service (message broker)
+```
+### Docker Compose
+
+``` 
+Docker Compose is used to run multi-container applications
