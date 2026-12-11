@@ -17,7 +17,7 @@ Services Included
 •	Payment – Payment processing service
 
 
-Databases & Messaging
+### Databases & Messaging
 
 ```
 •	MongoDB – Used by Catalogue & User services
