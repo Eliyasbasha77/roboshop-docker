@@ -15,3 +15,6 @@ Services Included
 •	Cart – Shopping cart service
 •	Shipping – Shipping service
 •	Payment – Payment processing service
+
+
+Databases & Messaging
