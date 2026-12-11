@@ -9,3 +9,9 @@ Architecture Overview
 The application follows a microservices architecture with the following components:
 
 Services Included
+•	Frontend – User interface (Nginx)
+•	Catalogue – Product catalogue service
+•	User – User management service
+•	Cart – Shopping cart service
+•	Shipping – Shipping service
+•	Payment – Payment processing service
