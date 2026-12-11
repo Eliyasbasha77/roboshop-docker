@@ -7,3 +7,5 @@ Architecture Overview
 
 ```
 The application follows a microservices architecture with the following components:
+
+Services Included
