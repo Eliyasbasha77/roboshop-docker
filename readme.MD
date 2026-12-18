@@ -31,3 +31,4 @@ The application follows a microservices architecture with the following componen
 ### Docker Compose
 
 ``` 
+Docker Compose is used to run multi-container applications
