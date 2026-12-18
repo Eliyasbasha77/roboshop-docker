@@ -23,7 +23,10 @@ The application follows a microservices architecture with the following componen
 ### Databases & Messaging
 
 ```
-
+•	MongoDB – Used by Catalogue & User services
+•	MySQL – Used by Shipping service
+•	Redis – Used by User & Cart services (caching)
+•	RabbitMQ – Used by Payment service (message broker)
 ```
 ### Docker Compose
 
