@@ -17,7 +17,7 @@ The application follows a microservices architecture with the following componen
 •	User – User management service
 •	Cart – Shopping cart service
 •	Shipping – Shipping service
-
+•	Payment – Payment processing service
 ```
 
 ### Databases & Messaging
